@@ -99,18 +99,31 @@ const About = () => {
           </div>
 
           <div className="space-y-6">
-            <div className="bg-gradient-to-br from-blue-50 to-indigo-50 dark:from-gray-800 dark:to-gray-700 p-8 rounded-2xl">
+            <div className="space-y-6">
               <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-6">
                 Beyond Code
               </h3>
-              <div className="grid grid-cols-2 gap-3">
+              <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
                 {passions.map((passion, index) => (
-                  <div
+                  <a
                     key={index}
-                    className="bg-white dark:bg-gray-600 px-4 py-2 rounded-lg text-center text-sm font-medium text-gray-700 dark:text-gray-200 shadow-sm hover:shadow-md transition-shadow duration-200"
+                    href={passion.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group bg-white dark:bg-gray-600 p-4 rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 transform hover:-translate-y-2 cursor-pointer border border-gray-100 dark:border-gray-500"
                   >
-                    {passion}
-                  </div>
+                    <div className="text-center">
+                      <div className="text-3xl mb-2 group-hover:scale-110 transition-transform duration-200">
+                        {passion.icon}
+                      </div>
+                      <h4 className="font-semibold text-gray-800 dark:text-gray-100 text-sm mb-1">
+                        {passion.name}
+                      </h4>
+                      <p className="text-xs text-gray-600 dark:text-gray-300 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+                        {passion.description}
+                      </p>
+                    </div>
+                  </a>
                 ))}
               </div>
             </div>
