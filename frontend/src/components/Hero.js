@@ -69,11 +69,17 @@ const Hero = () => {
 
           <div className="lg:w-1/2 mt-12 lg:mt-0 flex justify-center">
             <div className="relative">
-              <div className="w-80 h-80 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white text-6xl font-bold shadow-2xl">
-                PR
+              <div className="w-80 h-80 bg-gradient-to-br from-blue-400 via-purple-500 to-indigo-600 rounded-full flex items-center justify-center text-white text-6xl font-bold shadow-2xl transform hover:scale-105 transition-transform duration-300">
+                <div className="text-center">
+                  <div className="text-7xl font-black">PR</div>
+                  <div className="text-sm font-medium mt-2 opacity-80">Software Developer</div>
+                </div>
               </div>
-              <div className="absolute -top-4 -right-4 w-24 h-24 bg-yellow-400 rounded-full flex items-center justify-center text-2xl shadow-lg">
+              <div className="absolute -top-4 -right-4 w-24 h-24 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full flex items-center justify-center text-2xl shadow-lg transform hover:rotate-12 transition-transform duration-300">
                 👨‍💻
+              </div>
+              <div className="absolute -bottom-2 -left-4 w-20 h-20 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full flex items-center justify-center text-xl shadow-lg transform hover:-rotate-12 transition-transform duration-300">
+                🍳
               </div>
             </div>
           </div>
