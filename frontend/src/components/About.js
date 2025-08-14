@@ -61,15 +61,15 @@ const About = () => {
           <div className="space-y-6">
             <div className="bg-gradient-to-br from-blue-50 to-indigo-50 dark:from-gray-800 dark:to-gray-700 p-8 rounded-2xl">
               <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-6">
-                My Interests
+                Beyond Code
               </h3>
               <div className="grid grid-cols-2 gap-3">
-                {interests.map((interest, index) => (
+                {passions.map((passion, index) => (
                   <div
                     key={index}
                     className="bg-white dark:bg-gray-600 px-4 py-2 rounded-lg text-center text-sm font-medium text-gray-700 dark:text-gray-200 shadow-sm hover:shadow-md transition-shadow duration-200"
                   >
-                    {interest}
+                    {passion}
                   </div>
                 ))}
               </div>
