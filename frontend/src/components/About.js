@@ -10,14 +10,54 @@ const About = () => {
   ];
 
   const passions = [
-    'Problem Solving',
-    'Cooking & Recipe Creation',
-    'Content Creation',
-    'YouTube Vlogging',
-    'Algorithm Challenges',
-    'Web Development',
-    'AI & Machine Learning',
-    'Community Building'
+    { 
+      name: 'Problem Solving', 
+      icon: '🎯', 
+      link: 'https://leetcode.com/prerakraja',
+      description: 'LeetCode & Algorithm Challenges'
+    },
+    { 
+      name: 'Cooking & Recipe Creation', 
+      icon: '🍳', 
+      link: 'https://prerakraja.github.io/recipe-haven',
+      description: 'Culinary Adventures & Recipe Website'
+    },
+    { 
+      name: 'Content Creation', 
+      icon: '✍️', 
+      link: 'https://medium.com/@prerakraja',
+      description: 'Tech Articles & Blog Posts'
+    },
+    { 
+      name: 'YouTube Vlogging', 
+      icon: '📹', 
+      link: 'https://youtube.com/@prerakraja',
+      description: 'Coding Tutorials & Tech Reviews'
+    },
+    { 
+      name: 'Algorithm Challenges', 
+      icon: '🧩', 
+      link: 'https://github.com/prerakraja/competitive-programming',
+      description: 'Competitive Programming Solutions'
+    },
+    { 
+      name: 'Web Development', 
+      icon: '💻', 
+      link: 'https://github.com/prerakraja',
+      description: 'Full-Stack Web Applications'
+    },
+    { 
+      name: 'AI & Machine Learning', 
+      icon: '🤖', 
+      link: 'https://github.com/prerakraja/ai-projects',
+      description: 'ML Models & AI Applications'
+    },
+    { 
+      name: 'Community Building', 
+      icon: '🤝', 
+      link: 'https://linkedin.com/in/prerakraja',
+      description: 'Tech Community & Networking'
+    }
   ];
 
   return (
