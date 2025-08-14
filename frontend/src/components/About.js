@@ -9,15 +9,15 @@ const About = () => {
     { icon: Mail, label: 'Email', value: 'rajaprerak@gmail.com' },
   ];
 
-  const interests = [
-    'Software Development',
-    'Machine Learning',
-    'Computer Vision',
-    'Natural Language Processing',
-    'Software Engineering',
-    'Visualization',
-    'Algorithms',
-    'Image Processing'
+  const passions = [
+    'Problem Solving',
+    'Cooking & Recipe Creation',
+    'Content Creation',
+    'YouTube Vlogging',
+    'Algorithm Challenges',
+    'Web Development',
+    'AI & Machine Learning',
+    'Community Building'
   ];
 
   return (
